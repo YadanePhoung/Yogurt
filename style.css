@@ -1,0 +1,136 @@
+/* GENERAL BODY */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-image: url("https://image.slidesdocs.com/responsive-images/docs/watercolor-in-yellow-hue-page-border-background-word-template_b9efcce087__1131_1600.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 50px;
+    background-color: rgba(243, 255, 193, 0.9);
+    border-radius: 40px;
+    z-index: 1000;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #000000;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: rgb(222, 158, 9);
+}
+
+/* TITLE */
+h1 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    font-size: 60px;
+    color: #f7b500;
+    margin-top: 120px; /* space from navbar */
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+}
+
+/* INTRO SECTION */
+.intro {
+    text-align: center;
+    margin-top: 40px;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(8px);
+    border-radius: 30px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.intro p {
+    font-size: 18px;
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* ORDER BUTTON */
+.order-btn {
+    padding: 12px 35px;
+    background-color: #f7b500;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-bottom: 40px;
+}
+
+.order-btn:hover {
+    background-color: #e6a400;
+    transform: translateY(-3px);
+}
+
+/* IMAGES */
+.image-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.image-container img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    transition: 0.4s ease;
+}
+
+.image-container img:hover {
+    transform: scale(1.08);
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    margin-top: 80px;
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(6px);
+    border-radius: 20px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.testimonials h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.testimonials p {
+    font-style: italic;
+    margin: 10px 0;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 60px;
+    padding: 20px;
+    text-align: center;
+    background-color: #f7b500;
+    color: black;
+}
